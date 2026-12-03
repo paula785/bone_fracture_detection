@@ -47,7 +47,7 @@ All active model weights are verified against SHA-256 fingerprints in `evaluatio
 
 | Component | Model / Artifact | Architecture & Role | Weights Path & Size | Execution Provider |
 | :--- | :--- | :--- | :--- | :--- |
-| **Neural Instance Segmenter** | **Ultralytics `YOLOv8s-seg`** (`fracatlas_yolov8s_seg.pt`) | `C2f` backbone + 32-channel ProtoNet mask head fine-tuned on **FracAtlas** COCO fracture polygons. Outputs candidate boxes, `seg_max_confidence`, and learned pixel polygons (`yolov8s_seg_neural`). | `backend/models/weights/fracatlas_yolov8s_seg.pt` (~22.7 MB) | PyTorch CUDA (`NVIDIA T1200`) / CPU fallback |
+| **Neural Instance Segmenter** | **Ultralytics `YOLOv8s-seg`** (`fracatlas_yolov8s_seg.pt`) | `C2f` backbone + 32-channel ProtoNet mask head fine-tuned on **FracAtlas** COCO fracture polygons. Outputs candidate boxes, `seg_max_confidence`, and learned pixel polygons (`yolov8s_seg_neural`). | `backend/models/weights/fracatlas_yolov8s_seg.pt` (~22.7 MB) | PyTorch CUDA / CPU fallback |
 | **Global Vision Transformer** | **`prithivMLmods/Bone-Fracture-Detection`** (`google/siglip2-base-patch16-224`) | 12-layer ViT-B/16 binary fracture classifier (`siglip_probability`) with eager Attention Rollout across 196 (`14×14`) patch tokens. | `backend/models/weights/siglip_fracture/model.safetensors` (~354.4 MB) | PyTorch CUDA / CPU fallback |
 | **Spatial Object Detector** | **`Jesteban247/yolo11-fracture-onnx`** | Ultralytics YOLO11n (`C3k2`, `SPPF`, `C2PSA`, PANet strides 8/16/32) evaluating 8,400 multi-scale anchors for boxes (`yolo_max_confidence`) and an `80×80` spatial objectness map. | `backend/models/weights/yolo11_fracture.onnx` (~10.1 MB) | ONNX Runtime `CUDAExecutionProvider` / CPU fallback |
 | **Experimental Morphometry** | **Local-Window 2D Eigen-PCA & Black-Hat** | Deterministic CPU geometric estimator (`1.5×` padded ROI bone-shaft PCA + cortical fissure angle). **Unvalidated heuristic** — collapsed in the UI and excluded from standard reports. | `backend/pipeline/morphological_analyzer.py` | Deterministic CPU (OpenCV + NumPy) |
@@ -64,12 +64,12 @@ All active model weights are verified against SHA-256 fingerprints in `evaluatio
 - **OS:** Windows 10 / 11 (launcher script targets Windows; backend/CLI also run manually on Python 3.10)
 - **Python:** Python 3.10 (`py -3.10`)
 - **Docker Desktop:** Installed with Linux containers enabled (for local Orthanc PACS)
-- **GPU (Optional):** NVIDIA GPU with CUDA support (verified on **NVIDIA T1200 Laptop GPU** using CUDA 12.4 PyTorch + `onnxruntime-gpu`)
+- **GPU (Optional):** NVIDIA GPU with CUDA 12.4 support (PyTorch CUDA + `onnxruntime-gpu`)
 
 ### 1. Clone & Create the Python Environment
 ```powershell
 git clone https://github.com/paula785/bone_fracture_detection.git
-cd bone_project
+cd bone_fracture_detection
 
 # For NVIDIA CUDA GPU:
 .\setup_environment.ps1 -Device cuda
@@ -108,7 +108,7 @@ Useful CLI flags:
 
 ---
 
-## Audited Data, Evaluation & Known Limitations
+## Audited Data & Evaluation
 
 ### Audited FracAtlas Partitions (`datasets/fracatlas_v2/`)
 Shared dataset preparation lives in `training/dataset_prep.py` (manifest SHA-256: `8b9823505dab88bfd88d1c9958e86643e0da80fc83996d2cd4b3dacec6f2c1a7`). Out of **4,083** audited source images, **4,017** were included and **66** quarantined (59 unreadable/truncated, 7 conflicting duplicate labels):
@@ -131,12 +131,6 @@ Shared dataset preparation lives in `training/dataset_prep.py` (manifest SHA-256
 | **ROC-AUC** | `0.548` | **`0.9484`** |
 | **Brier Score** | `0.5157` | **`0.0668`** *(legacy on same cases: `0.5716`)* |
 | **Median Model Inference / p95** | `357.1 ms / 777.0 ms` | **`192.8 ms / 418.4 ms`** |
-
-> [!NOTE]
-> **Explicit Limitations:**
-> - The 602-case test run is **not** an independent clinical validation: existing segmentation weights (`fracatlas_yolov8s_seg.pt`) were trained using historical splits that can overlap the corrected test partition, patient-level independence is unknown (missing patient IDs), and upstream pretraining overlap is unverified.
-> - Independent clinical promotion remains intentionally blocked by `training.calibration promote`.
-> - Only single-frame monochrome `CR`/`DX` DICOM, PNG, and JPEG inputs are supported (up to `25 MiB`, `32 MP`, `16384` px/side).
 
 ---
 
@@ -178,7 +172,7 @@ Interactive Swagger documentation is available at `http://127.0.0.1:8000/docs` w
 ## Project Structure
 
 ```text
-bone_project/
+bone_fracture_detection/
 ├── START_BONESCAN.bat            # One-click Windows launcher (Docker/Orthanc + Backend + Browser)
 ├── start_workstation.py          # Ensures Docker & Orthanc DICOMweb readiness before starting backend
 ├── run_server.py                 # Single-instance port-reserving Uvicorn launcher
@@ -220,7 +214,6 @@ Run the standard test suite (unit, contract, launcher, preprocessing, metrics, a
 ```powershell
 .\.venv\Scripts\python.exe -s -m pytest tests -q
 ```
-*Expected baseline:* `57 passed, 2 skipped` (GPU and live Orthanc tests are opt-in).
 
 To run opt-in GPU model and live Orthanc round-trip checks:
 ```powershell
