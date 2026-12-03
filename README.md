@@ -5,10 +5,7 @@
 [![PyTorch CUDA 12.4](https://img.shields.io/badge/PyTorch-2.6%20CUDA%2012.4-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![ONNX Runtime GPU](https://img.shields.io/badge/ONNX%20Runtime-CUDAExecutionProvider-005CED)](https://onnxruntime.ai/)
 [![Orthanc PACS](https://img.shields.io/badge/Orthanc%20PACS-1.12.6%20DICOMweb-1E88E5)](https://www.orthanc-server.com/)
-[![Research Prototype](https://img.shields.io/badge/Status-Research%20Prototype-amber)](#research-disclaimer)
-
-> [!WARNING]
-> **Research Disclaimer:** BoneScan AI is a **local research prototype only**. It is **not** FDA-cleared or CE-marked and has **not** completed independent clinical validation. All outputs require review by a qualified clinician, and a negative AI alert does **not** exclude a fracture.
+![Research Prototype](https://img.shields.io/badge/Status-Research%20Prototype-amber)
 
 ---
 
