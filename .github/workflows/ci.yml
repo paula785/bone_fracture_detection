@@ -48,4 +48,4 @@ jobs:
             nbformat==5.10.4
 
       - name: Run CPU test suite
-        run: python -m pytest tests -q
+        run: python -m pytest tests -v --tb=short

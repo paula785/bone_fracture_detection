@@ -59,6 +59,7 @@ def reserve_listener(host,port):
             sock.setsockopt(socket.SOL_SOCKET,socket.SO_EXCLUSIVEADDRUSE,1)
         elif os.name!='nt':sock.setsockopt(socket.SOL_SOCKET,socket.SO_REUSEADDR,1)
         sock.bind((host,port))
+        sock.listen(128)
         return sock
     except OSError:
         sock.close();raise
