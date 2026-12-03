@@ -1,0 +1,240 @@
+{
+  "timestamp": "2026-10-16 22:49:57",
+  "total_samples": 20,
+  "metrics": {
+    "accuracy_pct": 95.0,
+    "sensitivity_pct": 100.0,
+    "specificity_pct": 90.0,
+    "precision_pct": 90.91,
+    "f1_score_pct": 95.24,
+    "avg_latency_ms": 468.3,
+    "confusion_matrix": {
+      "TP": 10,
+      "TN": 9,
+      "FP": 1,
+      "FN": 0
+    }
+  },
+  "individual_results": [
+    {
+      "index": 1,
+      "filename": "fracture_01.jpg",
+      "ground_truth": "Fractured",
+      "prediction": "Fractured",
+      "is_correct": true,
+      "confidence": 0.918,
+      "fracture_type": "Transverse",
+      "latency_ms": 726.7,
+      "boxes_count": 1
+    },
+    {
+      "index": 2,
+      "filename": "fracture_02.jpg",
+      "ground_truth": "Fractured",
+      "prediction": "Fractured",
+      "is_correct": true,
+      "confidence": 0.844,
+      "fracture_type": "Spiral",
+      "latency_ms": 460.7,
+      "boxes_count": 1
+    },
+    {
+      "index": 3,
+      "filename": "fracture_03.jpg",
+      "ground_truth": "Fractured",
+      "prediction": "Fractured",
+      "is_correct": true,
+      "confidence": 0.97,
+      "fracture_type": "Spiral",
+      "latency_ms": 456.9,
+      "boxes_count": 2
+    },
+    {
+      "index": 4,
+      "filename": "fracture_04.jpg",
+      "ground_truth": "Fractured",
+      "prediction": "Fractured",
+      "is_correct": true,
+      "confidence": 0.781,
+      "fracture_type": "Transverse",
+      "latency_ms": 437.6,
+      "boxes_count": 1
+    },
+    {
+      "index": 5,
+      "filename": "fracture_05.jpg",
+      "ground_truth": "Fractured",
+      "prediction": "Fractured",
+      "is_correct": true,
+      "confidence": 0.523,
+      "fracture_type": "Transverse",
+      "latency_ms": 418.2,
+      "boxes_count": 1
+    },
+    {
+      "index": 6,
+      "filename": "fracture_06.jpg",
+      "ground_truth": "Fractured",
+      "prediction": "Fractured",
+      "is_correct": true,
+      "confidence": 0.983,
+      "fracture_type": "Spiral",
+      "latency_ms": 532.7,
+      "boxes_count": 1
+    },
+    {
+      "index": 7,
+      "filename": "fracture_07.jpg",
+      "ground_truth": "Fractured",
+      "prediction": "Fractured",
+      "is_correct": true,
+      "confidence": 0.88,
+      "fracture_type": "Transverse",
+      "latency_ms": 509.0,
+      "boxes_count": 1
+    },
+    {
+      "index": 8,
+      "filename": "fracture_08.jpg",
+      "ground_truth": "Fractured",
+      "prediction": "Fractured",
+      "is_correct": true,
+      "confidence": 0.955,
+      "fracture_type": "Transverse",
+      "latency_ms": 501.9,
+      "boxes_count": 1
+    },
+    {
+      "index": 9,
+      "filename": "fracture_09.jpg",
+      "ground_truth": "Fractured",
+      "prediction": "Fractured",
+      "is_correct": true,
+      "confidence": 0.847,
+      "fracture_type": "Spiral",
+      "latency_ms": 395.7,
+      "boxes_count": 1
+    },
+    {
+      "index": 10,
+      "filename": "fracture_10.jpg",
+      "ground_truth": "Fractured",
+      "prediction": "Fractured",
+      "is_correct": true,
+      "confidence": 0.688,
+      "fracture_type": "Transverse",
+      "latency_ms": 409.7,
+      "boxes_count": 1
+    },
+    {
+      "index": 11,
+      "filename": "normal_01.jpg",
+      "ground_truth": "Normal",
+      "prediction": "Normal",
+      "is_correct": true,
+      "confidence": 0.646,
+      "fracture_type": "Normal",
+      "latency_ms": 382.9,
+      "boxes_count": 0
+    },
+    {
+      "index": 12,
+      "filename": "normal_02.jpg",
+      "ground_truth": "Normal",
+      "prediction": "Normal",
+      "is_correct": true,
+      "confidence": 0.751,
+      "fracture_type": "Normal",
+      "latency_ms": 428.0,
+      "boxes_count": 0
+    },
+    {
+      "index": 13,
+      "filename": "normal_03.jpg",
+      "ground_truth": "Normal",
+      "prediction": "Normal",
+      "is_correct": true,
+      "confidence": 0.735,
+      "fracture_type": "Normal",
+      "latency_ms": 411.5,
+      "boxes_count": 0
+    },
+    {
+      "index": 14,
+      "filename": "normal_04.jpg",
+      "ground_truth": "Normal",
+      "prediction": "Normal",
+      "is_correct": true,
+      "confidence": 0.853,
+      "fracture_type": "Normal",
+      "latency_ms": 628.6,
+      "boxes_count": 0
+    },
+    {
+      "index": 15,
+      "filename": "normal_05.jpg",
+      "ground_truth": "Normal",
+      "prediction": "Normal",
+      "is_correct": true,
+      "confidence": 0.745,
+      "fracture_type": "Normal",
+      "latency_ms": 462.8,
+      "boxes_count": 0
+    },
+    {
+      "index": 16,
+      "filename": "normal_06.jpg",
+      "ground_truth": "Normal",
+      "prediction": "Normal",
+      "is_correct": true,
+      "confidence": 0.772,
+      "fracture_type": "Normal",
+      "latency_ms": 519.4,
+      "boxes_count": 0
+    },
+    {
+      "index": 17,
+      "filename": "normal_07.jpg",
+      "ground_truth": "Normal",
+      "prediction": "Normal",
+      "is_correct": true,
+      "confidence": 0.785,
+      "fracture_type": "Normal",
+      "latency_ms": 418.6,
+      "boxes_count": 0
+    },
+    {
+      "index": 18,
+      "filename": "normal_08.jpg",
+      "ground_truth": "Normal",
+      "prediction": "Normal",
+      "is_correct": true,
+      "confidence": 0.866,
+      "fracture_type": "Normal",
+      "latency_ms": 414.7,
+      "boxes_count": 0
+    },
+    {
+      "index": 19,
+      "filename": "normal_09.jpg",
+      "ground_truth": "Normal",
+      "prediction": "Normal",
+      "is_correct": true,
+      "confidence": 0.852,
+      "fracture_type": "Normal",
+      "latency_ms": 404.9,
+      "boxes_count": 0
+    },
+    {
+      "index": 20,
+      "filename": "normal_10.jpg",
+      "ground_truth": "Normal",
+      "prediction": "Fractured",
+      "is_correct": false,
+      "confidence": 0.476,
+      "fracture_type": "Transverse",
+      "latency_ms": 444.9,
+      "boxes_count": 2
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "model_bundle_id": "candidate-98cd35453a8223ed1e4a",
+  "calibration_status": "fitted",
+  "is_broken": false,
+  "fracture_probability": 0.029001055136156847,
+  "hardware": {
+    "device": "CPU Execution Engine (ONNX + PyTorch)",
+    "component_time_ms": {
+      "siglip_classifier": 486.83,
+      "yolo11_detector": 453.86,
+      "yolov8s_seg_fracatlas": 611.71
+    },
+    "inference_time_ms": 1552.5,
+    "preprocessing_time_ms": 9898.5,
+    "rendering_time_ms": 0.0,
+    "pipeline_time_ms": 11451.8
+  }
+}

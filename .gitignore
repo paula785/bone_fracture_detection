@@ -1,0 +1,42 @@
+# Local secrets and generated PACS configuration
+.env
+infra/orthanc.json
+
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local runtime state, SQLite history, and build/scratch outputs
+runtime/
+.presentation-build/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Large binary model weights (download via backend/download_models.py or train via Colab)
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+backend/models/staging/
+
+# Raw third-party datasets and training run artifacts (keep frozen manifests in datasets/fracatlas_v2/)
+datasets/FracAtlas/
+datasets/FracAtlas.zip
+datasets/fracatlas_yolo_seg/
+training/runs/
+training/local_checks/
+training/exports/
+
+# Heavy legacy backups, third-party benchmark image folders, and raw per-image prediction dumps
+evaluation/legacy/
+evaluation/full_dataset/
+evaluation/benchmark_20_dataset/
+evaluation/**/predictions.json
+evaluation/ui_checks/

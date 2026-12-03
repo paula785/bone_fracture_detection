@@ -1,0 +1,7 @@
+{
+  "eligible": false,
+  "reasons": [
+    "Independent validation blocked: patient independence or upstream overlap is unverified",
+    "Segmentation needs a full retraining provenance bundle"
+  ]
+}

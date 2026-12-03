@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "sample inference",
+    "save/reopen",
+    "PACS search",
+    "DICOM upload",
+    "true windowing without analysis",
+    "responsive layout",
+    "rejected input clears findings"
+  ],
+  "console_errors": []
+}

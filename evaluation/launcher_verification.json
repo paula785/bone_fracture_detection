@@ -1,0 +1,31 @@
+{
+  "reused_process_id": 31172,
+  "reuse_seconds": 0.374,
+  "duplicate_launcher_exit_code": 0,
+  "duplicate_launcher_output": "BoneScan AI fracture research workstation\n[OK] BoneScan is already running. Reusing http://127.0.0.1:8000. No additional models loaded.\n",
+  "url": "http://127.0.0.1:8000/?ui=29b67b948f3d8fd2",
+  "ui_build": "29b67b948f3d8fd2",
+  "assets": {
+    "styles.css": {
+      "cache_control": "no-store, max-age=0",
+      "sha256": "666619a6935509d9f60c89d412d3eeea8baf572d7024297d161b7972fb3e7c31"
+    },
+    "app.js": {
+      "cache_control": "no-store, max-age=0",
+      "sha256": "a319d4ff848cec71964f69b06df73cedfb5d4e3e742299b57102e485b6ba2522"
+    }
+  },
+  "models_ready": true,
+  "training": false,
+  "targeted_cpu_tests_passed": 32,
+  "browser": {
+    "stylesheet_version_matches_script": true,
+    "ui_build": "29b67b948f3d8fd2",
+    "console_errors": 0,
+    "desktop_page_width": 1440,
+    "desktop_scroll_width": 1440,
+    "canvas_width": 908,
+    "shortcut_dialog_closed": true,
+    "screenshot": "ui_checks/cache_fix_desktop.png"
+  }
+}

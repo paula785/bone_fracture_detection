@@ -1,0 +1,41 @@
+{
+  "bundle_id": "candidate-98cd35453a8223ed1e4a",
+  "calibration": {
+    "coef": [
+      1.8962174832413412
+    ],
+    "features": [
+      "seg_max_confidence"
+    ],
+    "intercept": -2.1604113619481518,
+    "mean": [
+      0.13530364647458162
+    ],
+    "scale": [
+      0.1899663824749722
+    ],
+    "threshold": 0.059809257646738535
+  },
+  "calibration_targets_met": true,
+  "candidate_name": "segmenter",
+  "code_sha256": "94d1ec1d4e7cf700a591b04867317832bcf0734d9ccc4ae52a0028312cc14f7a",
+  "manifest_sha256": "8b9823505dab88bfd88d1c9958e86643e0da80fc83996d2cd4b3dacec6f2c1a7",
+  "patient_independence": "unverified",
+  "preprocessing_id": "legacy-clahe-letterbox-v1",
+  "required_models": [
+    "yolov8s_seg_fracatlas"
+  ],
+  "schema_version": "bonescan.bundle.v2",
+  "status": "experimental_candidate",
+  "training_provenance": null,
+  "upstream_overlap": "unverified",
+  "weight_hashes": {
+    "fracatlas_yolov8s_seg.pt": "90b58aa1de7785a625d79e2023cad2e1ea36f1af17626c30aa8e270b548627d5",
+    "siglip_fracture/config.json": "406321acff3758e856532fa40aa2224cd91da2dd37426d0e5b6fb914a6b815a9",
+    "siglip_fracture/model.safetensors": "1fe991a340c25c67413f22305e8a5f3e928a460eba863d5fd21f8f3ae80a89dd",
+    "siglip_fracture/preprocessor_config.json": "9b36b57ebaf20f09bf4c22100ccc21877ea6bfe5aead0c00c59f8af8ccefacfc",
+    "yolo11_fracture.onnx": "5f16fff48dc54a5ca2b4c625a8df4d55c2beaef18b202fc8dba6e1117a112686",
+    "yolov8s-seg.pt": "0bac0770b55e5eb5b76a61bc535673288dcec36c2bc0cd25ee0d584c632f3413"
+  },
+  "weights_directory": "weights"
+}

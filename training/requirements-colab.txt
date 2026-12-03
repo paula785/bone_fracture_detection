@@ -1,0 +1,5 @@
+# PyTorch/CUDA come from the selected Colab runtime; record their actual versions.
+ultralytics==8.4.183
+numpy==2.2.6
+pillow==12.3.0
+scikit-learn==1.7.2

@@ -1,0 +1,76 @@
+{
+  "scope": "real existing-model inference; no training",
+  "requests": [
+    {
+      "request": 0,
+      "status": 429,
+      "request_latency_ms": 19.3,
+      "server_timing": "request;dur=2.1",
+      "error_code": "busy",
+      "is_broken": null,
+      "hardware": null
+    },
+    {
+      "request": 1,
+      "status": 200,
+      "request_latency_ms": 3358.3,
+      "server_timing": "request;dur=3338.6",
+      "error_code": null,
+      "is_broken": true,
+      "hardware": {
+        "device": "NVIDIA T1200 Laptop GPU (PyTorch CUDA; ONNX CUDA)",
+        "component_time_ms": {
+          "siglip_classifier": 131.46,
+          "yolo11_detector": 199.57,
+          "yolov8s_seg_fracatlas": 42.86
+        },
+        "inference_time_ms": 373.9,
+        "preprocessing_time_ms": 258.0,
+        "rendering_time_ms": 416.5,
+        "pipeline_time_ms": 1071.7
+      }
+    },
+    {
+      "request": 2,
+      "status": 200,
+      "request_latency_ms": 2286.2,
+      "server_timing": "request;dur=2268.2",
+      "error_code": null,
+      "is_broken": true,
+      "hardware": {
+        "device": "NVIDIA T1200 Laptop GPU (PyTorch CUDA; ONNX CUDA)",
+        "component_time_ms": {
+          "siglip_classifier": 83.64,
+          "yolo11_detector": 248.46,
+          "yolov8s_seg_fracatlas": 37.78
+        },
+        "inference_time_ms": 369.9,
+        "preprocessing_time_ms": 229.5,
+        "rendering_time_ms": 455.1,
+        "pipeline_time_ms": 1076.9
+      }
+    },
+    {
+      "request": 3,
+      "status": 200,
+      "request_latency_ms": 1215.5,
+      "server_timing": "request;dur=1188.9",
+      "error_code": null,
+      "is_broken": true,
+      "hardware": {
+        "device": "NVIDIA T1200 Laptop GPU (PyTorch CUDA; ONNX CUDA)",
+        "component_time_ms": {
+          "siglip_classifier": 209.2,
+          "yolo11_detector": 207.45,
+          "yolov8s_seg_fracatlas": 42.35
+        },
+        "inference_time_ms": 459.0,
+        "preprocessing_time_ms": 222.3,
+        "rendering_time_ms": 460.3,
+        "pipeline_time_ms": 1178.2
+      }
+    }
+  ],
+  "malformed_upload_status": 400,
+  "blank_upload_status": 400
+}

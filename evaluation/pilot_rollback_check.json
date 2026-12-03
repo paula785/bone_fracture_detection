@@ -1,0 +1,5 @@
+{
+  "rollback_to_legacy": true,
+  "restore_experimental": true,
+  "weights_changed": false
+}

@@ -1,0 +1,570 @@
+{
+  "candidates": [
+    {
+      "component_count": 1,
+      "features": [
+        "siglip_probability"
+      ],
+      "measured_pipeline_median_ms": 219.8,
+      "metrics": {
+        "accuracy": 0.20930232558139536,
+        "accuracy_95ci": [
+          0.17869943193678708,
+          0.24359167260185657
+        ],
+        "average_precision": 0.1732810543785817,
+        "balanced_accuracy": 0.48622675351647315,
+        "brier_score": 0.14700281038866173,
+        "completed_cases": 602,
+        "ece_10bin": 0.008036205434673038,
+        "f1": 0.2916666666666667,
+        "fn": 9,
+        "fp": 467,
+        "log_loss": 0.47124477973329365,
+        "npv": 0.7567567567567568,
+        "npv_95ci": [
+          0.5988270787855735,
+          0.8663864701088361
+        ],
+        "precision": 0.17345132743362832,
+        "precision_95ci": [
+          0.14446309722769624,
+          0.20685000719159086
+        ],
+        "reliability_bins": [
+          {
+            "bin": [
+              0.0,
+              0.1
+            ],
+            "count": 0,
+            "mean_score": null,
+            "positive_fraction": null
+          },
+          {
+            "bin": [
+              0.1,
+              0.2
+            ],
+            "count": 585,
+            "mean_score": 0.17703326039415743,
+            "positive_fraction": 0.1811965811965812
+          },
+          {
+            "bin": [
+              0.2,
+              0.3
+            ],
+            "count": 17,
+            "mean_score": 0.2001325295444275,
+            "positive_fraction": 0.058823529411764705
+          },
+          {
+            "bin": [
+              0.3,
+              0.4
+            ],
+            "count": 0,
+            "mean_score": null,
+            "positive_fraction": null
+          },
+          {
+            "bin": [
+              0.4,
+              0.5
+            ],
+            "count": 0,
+            "mean_score": null,
+            "positive_fraction": null
+          },
+          {
+            "bin": [
+              0.5,
+              0.6
+            ],
+            "count": 0,
+            "mean_score": null,
+            "positive_fraction": null
+          },
+          {
+            "bin": [
+              0.6,
+              0.7
+            ],
+            "count": 0,
+            "mean_score": null,
+            "positive_fraction": null
+          },
+          {
+            "bin": [
+              0.7,
+              0.8
+            ],
+            "count": 0,
+            "mean_score": null,
+            "positive_fraction": null
+          },
+          {
+            "bin": [
+              0.8,
+              0.9
+            ],
+            "count": 0,
+            "mean_score": null,
+            "positive_fraction": null
+          },
+          {
+            "bin": [
+              0.9,
+              1.0
+            ],
+            "count": 0,
+            "mean_score": null,
+            "positive_fraction": null
+          }
+        ],
+        "roc_auc": 0.4857736240913811,
+        "sensitivity": 0.9158878504672897,
+        "sensitivity_95ci": [
+          0.8478305980132816,
+          0.9551180544757967
+        ],
+        "specificity": 0.05656565656565657,
+        "specificity_95ci": [
+          0.03942272910268046,
+          0.08053814777023363
+        ],
+        "tn": 28,
+        "tp": 98
+      },
+      "name": "siglip",
+      "threshold": 0.1364099260085888
+    },
+    {
+      "component_count": 1,
+      "features": [
+        "yolo_max_confidence"
+      ],
+      "measured_pipeline_median_ms": 219.8,
+      "metrics": {
+        "accuracy": 0.21760797342192692,
+        "accuracy_95ci": [
+          0.18649351659728217,
+          0.2523035563831145
+        ],
+        "average_precision": 0.15629772169684433,
+        "balanced_accuracy": 0.4876144623808175,
+        "brier_score": 0.147302922592055,
+        "completed_cases": 602,
+        "ece_10bin": 0.014570556254756534,
+        "f1": 0.29172932330827067,
+        "fn": 10,
+        "fp": 461,
+        "log_loss": 0.4718506751395358,
+        "npv": 0.7727272727272727,
+        "npv_95ci": [
+          0.6300764193536367,
+          0.8715805240508284
+        ],
+        "precision": 0.17383512544802868,
+        "precision_95ci": [
+          0.14464996428570756,
+          0.20748043783157935
+        ],
+        "reliability_bins": [
+          {
+            "bin": [
+              0.0,
+              0.1
+            ],
+            "count": 0,
+            "mean_score": null,
+            "positive_fraction": null
+          },
+          {
+            "bin": [
+              0.1,
+              0.2
+            ],
+            "count": 567,
+            "mean_score": 0.1756299442162147,
+            "positive_fraction": 0.18342151675485008
+          },
+          {
+            "bin": [
+              0.2,
+              0.3
+            ],
+            "count": 35,
+            "mean_score": 0.21010437817020491,
+            "positive_fraction": 0.08571428571428572
+          },
+          {
+            "bin": [
+              0.3,
+              0.4
+            ],
+            "count": 0,
+            "mean_score": null,
+            "positive_fraction": null
+          },
+          {
+            "bin": [
+              0.4,
+              0.5
+            ],
+            "count": 0,
+            "mean_score": null,
+            "positive_fraction": null
+          },
+          {
+            "bin": [
+              0.5,
+              0.6
+            ],
+            "count": 0,
+            "mean_score": null,
+            "positive_fraction": null
+          },
+          {
+            "bin": [
+              0.6,
+              0.7
+            ],
+            "count": 0,
+            "mean_score": null,
+            "positive_fraction": null
+          },
+          {
+            "bin": [
+              0.7,
+              0.8
+            ],
+            "count": 0,
+            "mean_score": null,
+            "positive_fraction": null
+          },
+          {
+            "bin": [
+              0.8,
+              0.9
+            ],
+            "count": 0,
+            "mean_score": null,
+            "positive_fraction": null
+          },
+          {
+            "bin": [
+              0.9,
+              1.0
+            ],
+            "count": 0,
+            "mean_score": null,
+            "positive_fraction": null
+          }
+        ],
+        "roc_auc": 0.4473520249221184,
+        "sensitivity": 0.9065420560747663,
+        "sensitivity_95ci": [
+          0.8364631287640076,
+          0.9484417337814959
+        ],
+        "specificity": 0.06868686868686869,
+        "specificity_95ci": [
+          0.049566342783430695,
+          0.09445027321824198
+        ],
+        "tn": 34,
+        "tp": 97
+      },
+      "name": "detector",
+      "threshold": 0.1578596611693011
+    },
+    {
+      "component_count": 1,
+      "features": [
+        "seg_max_confidence"
+      ],
+      "measured_pipeline_median_ms": 219.8,
+      "metrics": {
+        "accuracy": 0.7375415282392026,
+        "accuracy_95ci": [
+          0.7009687928143379,
+          0.7711019046197988
+        ],
+        "average_precision": 0.769246913599727,
+        "balanced_accuracy": 0.8037760785424337,
+        "brier_score": 0.07375698790517404,
+        "completed_cases": 602,
+        "ece_10bin": 0.021122127883684897,
+        "f1": 0.5511363636363636,
+        "fn": 10,
+        "fp": 148,
+        "log_loss": 0.25847182890640485,
+        "npv": 0.9719887955182073,
+        "npv_95ci": [
+          0.94921309676082,
+          0.9847150641034749
+        ],
+        "precision": 0.39591836734693875,
+        "precision_95ci": [
+          0.33674113285941903,
+          0.458309096143021
+        ],
+        "reliability_bins": [
+          {
+            "bin": [
+              0.0,
+              0.1
+            ],
+            "count": 418,
+            "mean_score": 0.04285284596913679,
+            "positive_fraction": 0.03588516746411483
+          },
+          {
+            "bin": [
+              0.1,
+              0.2
+            ],
+            "count": 58,
+            "mean_score": 0.14283509892030205,
+            "positive_fraction": 0.20689655172413793
+          },
+          {
+            "bin": [
+              0.2,
+              0.3
+            ],
+            "count": 21,
+            "mean_score": 0.2396887991824626,
+            "positive_fraction": 0.23809523809523808
+          },
+          {
+            "bin": [
+              0.3,
+              0.4
+            ],
+            "count": 9,
+            "mean_score": 0.3472105821252185,
+            "positive_fraction": 0.2222222222222222
+          },
+          {
+            "bin": [
+              0.4,
+              0.5
+            ],
+            "count": 16,
+            "mean_score": 0.45392796400407665,
+            "positive_fraction": 0.5625
+          },
+          {
+            "bin": [
+              0.5,
+              0.6
+            ],
+            "count": 12,
+            "mean_score": 0.5537488115612856,
+            "positive_fraction": 0.5
+          },
+          {
+            "bin": [
+              0.6,
+              0.7
+            ],
+            "count": 12,
+            "mean_score": 0.6529245683355439,
+            "positive_fraction": 0.5833333333333334
+          },
+          {
+            "bin": [
+              0.7,
+              0.8
+            ],
+            "count": 7,
+            "mean_score": 0.7543139334562001,
+            "positive_fraction": 0.8571428571428571
+          },
+          {
+            "bin": [
+              0.8,
+              0.9
+            ],
+            "count": 17,
+            "mean_score": 0.8671443335664413,
+            "positive_fraction": 0.8823529411764706
+          },
+          {
+            "bin": [
+              0.9,
+              1.0
+            ],
+            "count": 32,
+            "mean_score": 0.9604226611382545,
+            "positive_fraction": 0.9375
+          }
+        ],
+        "roc_auc": 0.9083168129897101,
+        "sensitivity": 0.9065420560747663,
+        "sensitivity_95ci": [
+          0.8364631287640076,
+          0.9484417337814959
+        ],
+        "specificity": 0.701010101010101,
+        "specificity_95ci": [
+          0.6592572376058534,
+          0.7396671029460602
+        ],
+        "tn": 347,
+        "tp": 97
+      },
+      "name": "segmenter",
+      "threshold": 0.059809257646738535
+    },
+    {
+      "component_count": 3,
+      "features": [
+        "siglip_probability",
+        "yolo_max_confidence",
+        "seg_max_confidence"
+      ],
+      "measured_pipeline_median_ms": 219.8,
+      "metrics": {
+        "accuracy": 0.7026578073089701,
+        "accuracy_95ci": [
+          0.6649528694789584,
+          0.7377927604998158
+        ],
+        "average_precision": 0.7712859606525521,
+        "balanced_accuracy": 0.7825639573303125,
+        "brier_score": 0.07407480490230303,
+        "completed_cases": 602,
+        "ece_10bin": 0.02571437653984341,
+        "f1": 0.5201072386058981,
+        "fn": 10,
+        "fp": 169,
+        "log_loss": 0.25949352014746363,
+        "npv": 0.9702380952380952,
+        "npv_95ci": [
+          0.9460902492353229,
+          0.9837551001124938
+        ],
+        "precision": 0.36466165413533835,
+        "precision_95ci": [
+          0.3091256865713012,
+          0.4240509708827968
+        ],
+        "reliability_bins": [
+          {
+            "bin": [
+              0.0,
+              0.1
+            ],
+            "count": 416,
+            "mean_score": 0.04386784517187302,
+            "positive_fraction": 0.036057692307692304
+          },
+          {
+            "bin": [
+              0.1,
+              0.2
+            ],
+            "count": 60,
+            "mean_score": 0.14047496637695686,
+            "positive_fraction": 0.2
+          },
+          {
+            "bin": [
+              0.2,
+              0.3
+            ],
+            "count": 22,
+            "mean_score": 0.23999483694457685,
+            "positive_fraction": 0.2727272727272727
+          },
+          {
+            "bin": [
+              0.3,
+              0.4
+            ],
+            "count": 8,
+            "mean_score": 0.34132634560067077,
+            "positive_fraction": 0.25
+          },
+          {
+            "bin": [
+              0.4,
+              0.5
+            ],
+            "count": 16,
+            "mean_score": 0.45666022373819504,
+            "positive_fraction": 0.5625
+          },
+          {
+            "bin": [
+              0.5,
+              0.6
+            ],
+            "count": 10,
+            "mean_score": 0.5489548447636972,
+            "positive_fraction": 0.4
+          },
+          {
+            "bin": [
+              0.6,
+              0.7
+            ],
+            "count": 14,
+            "mean_score": 0.6547386127644553,
+            "positive_fraction": 0.5714285714285714
+          },
+          {
+            "bin": [
+              0.7,
+              0.8
+            ],
+            "count": 6,
+            "mean_score": 0.7459710291410738,
+            "positive_fraction": 1.0
+          },
+          {
+            "bin": [
+              0.8,
+              0.9
+            ],
+            "count": 15,
+            "mean_score": 0.8593361639168601,
+            "positive_fraction": 0.8
+          },
+          {
+            "bin": [
+              0.9,
+              1.0
+            ],
+            "count": 35,
+            "mean_score": 0.9555789424469887,
+            "positive_fraction": 0.9428571428571428
+          }
+        ],
+        "roc_auc": 0.9075804776739356,
+        "sensitivity": 0.9065420560747663,
+        "sensitivity_95ci": [
+          0.8364631287640076,
+          0.9484417337814959
+        ],
+        "specificity": 0.6585858585858586,
+        "specificity_95ci": [
+          0.6157351714768189,
+          0.6989940821244396
+        ],
+        "tn": 326,
+        "tp": 97
+      },
+      "name": "fusion",
+      "threshold": 0.05622412187727196
+    }
+  ],
+  "excluded": [],
+  "manifest_sha256": "8b9823505dab88bfd88d1c9958e86643e0da80fc83996d2cd4b3dacec6f2c1a7",
+  "method": "grouped 5-fold out-of-fold calibration; threshold chosen on calibration data only",
+  "selected": "segmenter"
+}
