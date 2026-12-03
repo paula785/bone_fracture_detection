@@ -1,0 +1,1 @@
+backend/models/weights/fracatlas_yolov8s_seg.pt filter=lfs diff=lfs merge=lfs -text

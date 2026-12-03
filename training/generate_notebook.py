@@ -150,7 +150,6 @@ else:
         if cell['cell_type']=='code':
             cell['metadata']={'cellView':'form','jupyter':{'source_hidden':True}}
     path=ROOT/'training/BoneScan_Colab_Training_v2.ipynb';path.write_text(json.dumps(nb,indent=2),encoding='utf-8')
-    (ROOT/'training/Train_FracAtlas_YOLOv8_Seg_Colab.ipynb').write_text(json.dumps(nb,indent=2),encoding='utf-8')
     (out/'bundle_sha256.txt').write_text(digest+'  '+bundle.name+'\n',encoding='utf-8')
     print(json.dumps({'notebook':str(path),'bundle':str(bundle),'bundle_sha256':digest,'members':len(members)},indent=2))
     return path,bundle

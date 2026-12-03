@@ -1,11 +1,17 @@
 # BoneScan AI — Musculoskeletal Fracture Research Workstation (v4.0)
 
+[![CI](https://github.com/paula785/bone_fracture_detection/actions/workflows/ci.yml/badge.svg)](https://github.com/paula785/bone_fracture_detection/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.156-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![PyTorch CUDA 12.4](https://img.shields.io/badge/PyTorch-2.6%20CUDA%2012.4-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![ONNX Runtime GPU](https://img.shields.io/badge/ONNX%20Runtime-CUDAExecutionProvider-005CED)](https://onnxruntime.ai/)
 [![Orthanc PACS](https://img.shields.io/badge/Orthanc%20PACS-1.12.6%20DICOMweb-1E88E5)](https://www.orthanc-server.com/)
 ![Research Prototype](https://img.shields.io/badge/Status-Research%20Prototype-amber)
+
+*Research prototype for musculoskeletal fracture analysis; experimental outputs require clinician review and have not completed independent clinical validation.*
+
+![BoneScan AI Research Workstation](docs/assets/workstation_desktop.jpg)
 
 ---
 
@@ -78,12 +84,12 @@ cd bone_fracture_detection
 # .\setup_environment.ps1 -Device cpu
 ```
 
-### 2. Download Model Weights
-Large binary model weights are excluded from GitHub. Download the base open-source weights (~390 MB total):
+### 2. Download & Verify Model Weights
+Download and SHA-256-verify all required model weights (~410 MB total, including `fracatlas_yolov8s_seg.pt` if the repository was cloned without Git LFS):
 ```powershell
 .\.venv\Scripts\python.exe -s backend\download_models.py
 ```
-For the FracAtlas segmentation weights (`backend/models/weights/fracatlas_yolov8s_seg.pt`), either place your trained checkpoint there or train it via Google Colab using [`training/BoneScan_Colab_Training_v2.ipynb`](training/BoneScan_Colab_Training_v2.ipynb) (see [`training/COLAB_SETUP.md`](training/COLAB_SETUP.md) for instructions and `training.import_result` staging).
+If you want to retrain or experiment with the segmentation model on Colab GPU, use [`training/BoneScan_Colab_Training_v2.ipynb`](training/BoneScan_Colab_Training_v2.ipynb) (see [`training/COLAB_SETUP.md`](training/COLAB_SETUP.md) for staging via `training.import_result`).
 
 ### 3. Verify Environment & Weights
 ```powershell
@@ -173,6 +179,8 @@ Interactive Swagger documentation is available at `http://127.0.0.1:8000/docs` w
 
 ```text
 bone_fracture_detection/
+├── .github/workflows/ci.yml      # GitHub Actions CPU test workflow
+├── LICENSE                       # MIT License
 ├── START_BONESCAN.bat            # One-click Windows launcher (Docker/Orthanc + Backend + Browser)
 ├── start_workstation.py          # Ensures Docker & Orthanc DICOMweb readiness before starting backend
 ├── run_server.py                 # Single-instance port-reserving Uvicorn launcher
@@ -193,7 +201,7 @@ bone_fracture_detection/
 │   ├── dicom_view.py             # Source-pixel CR/DX DICOM windowing renderer
 │   ├── dicom_export.py           # Referenced DICOM Enhanced SR & Binary SEG exporter
 │   ├── history.py                # SQLite metadata & artifact folder lifecycle manager
-│   ├── download_models.py        # Resumable downloader for base open-source weights
+│   ├── download_models.py        # Resumable SHA-256-verified downloader for all model weights
 │   ├── models/active_bundle.json # Active experimental bundle fingerprint & calibration params
 │   └── pipeline/                 # Preprocessor, inference engine, visualizer, analyzer, reports
 ├── frontend/                     # Zero-dependency HTML5 Canvas PACS workstation UI
@@ -203,7 +211,9 @@ bone_fracture_detection/
 ├── training/                     # Colab v2 notebook, dataset prep, training, calibration & eval CLI
 ├── tests/                        # Unit, contract, launcher, reliability, GPU & Playwright browser tests
 ├── samples/                      # Ready-to-use sample musculoskeletal radiographs
-└── docs/RESEARCH_PILOT.md        # Detailed operator guide and architecture notes
+└── docs/
+    ├── RESEARCH_PILOT.md         # Detailed operator guide and architecture notes
+    └── assets/workstation_desktop.jpg
 ```
 
 ---
@@ -231,3 +241,11 @@ For end-to-end Playwright browser verification against a live server, see [`docs
 - [**Research Pilot Operator Guide (`docs/RESEARCH_PILOT.md`)**](docs/RESEARCH_PILOT.md)
 - [**Research Pilot Acceptance Report (`evaluation/pilot_acceptance.md`)**](evaluation/pilot_acceptance.md)
 - [**Google Colab Training Setup (`training/COLAB_SETUP.md`)**](training/COLAB_SETUP.md)
+
+---
+
+## License & Data Attribution
+
+- **Code:** Licensed under the [MIT License](LICENSE).
+- **Sample Radiographs & Dataset Manifests (`samples/`, `datasets/fracatlas_v2/`):** Derived from **FracAtlas** (Abedeen et al., *Scientific Data*, 2023, `DOI: 10.6084/m9.figshare.22363012`), licensed under **CC BY 4.0**.
+- **Upstream Model Weights:** Retain their respective original licenses (Ultralytics YOLOv8/YOLO11, `prithivMLmods/Bone-Fracture-Detection` / Google SigLIP).

@@ -18,8 +18,9 @@ runtime/
 .DS_Store
 Thumbs.db
 
-# Large binary model weights (download via backend/download_models.py or train via Colab)
+# Large binary model weights (download via backend/download_models.py; fracatlas_yolov8s_seg.pt is hosted via Git LFS)
 *.pt
+!backend/models/weights/fracatlas_yolov8s_seg.pt
 *.pth
 *.onnx
 *.safetensors
